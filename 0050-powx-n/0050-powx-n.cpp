@@ -7,9 +7,7 @@ public:
             b = 1.0L /b;
             a = -a;
         }
-
         double ans = 1.0L;
-
         while (a > 0) {
             if (a % 2 == 1) {
                 ans *= b;
@@ -18,7 +16,6 @@ public:
             b=b*b;
             a=a/2;
         }
-
         return (double)ans;
     }
 };
