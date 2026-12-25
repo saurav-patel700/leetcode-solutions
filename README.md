@@ -859,4 +859,8 @@ A collection of my LeetCode solutions in C++, organized by topic and difficulty.
 |  |
 | ------- |
 | [1791-find-center-of-star-graph](https://github.com/saurav-patel700/leetcode-solutions/tree/master/1791-find-center-of-star-graph) |
+## Database
+|  |
+| ------- |
+| [1757-recyclable-and-low-fat-products](https://github.com/saurav-patel700/leetcode-solutions/tree/master/1757-recyclable-and-low-fat-products) |
 <!---LeetCode Topics End-->
