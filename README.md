@@ -866,5 +866,6 @@ A collection of my LeetCode solutions in C++, organized by topic and difficulty.
 ## Database
 |  |
 | ------- |
+| [1693-daily-leads-and-partners](https://github.com/saurav-patel700/leetcode-solutions/tree/master/1693-daily-leads-and-partners) |
 | [1757-recyclable-and-low-fat-products](https://github.com/saurav-patel700/leetcode-solutions/tree/master/1757-recyclable-and-low-fat-products) |
 <!---LeetCode Topics End-->
